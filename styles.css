@@ -1,5 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Quicksand:wght@400;500;600;700&display=swap');
-
 /* Color Variables - soft pastel pink with CadetBlue accents */
 :root {
     --bg-main: #FFF7F9;           /* Page background (soft blush) */
@@ -107,10 +105,11 @@ body {
     text-align: center;
 }
 
-.social-links h2 {
+.section-title {
     font-family: 'Fredoka', 'Quicksand', sans-serif;
+    text-align: center;
     color: var(--color-cadet-dark);
-    margin-bottom: 1rem;
+    margin: 0 0 1rem;
     font-size: 1.5rem;
     font-weight: 600;
 }
@@ -153,13 +152,22 @@ footer.footer .footer-text {
     margin-bottom: 0.5rem;
 }
 
-footer.footer .footer-email {
-    color: var(--color-cadet-dark);
+footer.footer .booking-btn {
+    display: inline-block;
+    background-color: var(--color-pink);
+    color: var(--text-primary);
+    font-family: 'Fredoka', 'Quicksand', sans-serif;
+    font-weight: 600;
+    padding: 0.6rem 1.8rem;
+    border-radius: 9999px;
     text-decoration: none;
-    font-style: italic;
+    box-shadow: 0 4px 12px rgba(224, 112, 140, 0.25);
+    transition: all 0.25s ease;
 }
 
-footer.footer .footer-email:hover {
-    color: var(--color-accent);
-    text-decoration: underline;
+footer.footer .booking-btn:hover {
+    background-color: var(--color-cadet-dark);
+    color: #FFFFFF;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(95, 158, 160, 0.35);
 }
