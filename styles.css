@@ -1,17 +1,14 @@
 /* Color Variables */
 :root {
-    --bg-lightest: #edece8;
-    --bg-light: #eeddd3;
-    --bg-medium: #f0efeb;
-    --bg-base: #fff1e6;
-    --bg-warm: #eddcd2;
-    --bg-rose: #e8d1c5;
-    --primary-pink: #ffc4d6;
-    --text-dark: #5a4a42;
-    --text-medium: #6d5b53;
-    --acc-seafoam-light: #a3d9d1;
-    --text-dark-slate: #3a4e4b;
-    --text-dark-navy: #3b4451;
+--bg-main: #FFF9FB;           /* Main background */
+--bg-surface: #F0FBF7;        /* Photo frame, social links */
+--border-subtle: #F2DCE2;     /* Borders */
+--color-pink: #FFB5C8;        /* Skill tag borders */
+--color-seafoam: #A8E6CF;     /* Available for future use */
+--color-accent: #D45D79;      /* Accent elements */
+--color-highlight: #FFF3B0;   /* Skill tags, hovers */
+--text-primary: #3D3136;      /* Main text */
+--text-muted: #7D6B72; 
 }
 
 body {
@@ -35,12 +32,12 @@ body {
 }
 
 .photo-frame {
-    background-color: var(--bg-base);
+    background-color: var(--bg-main);
     padding: 1rem;
     border-radius: 1rem;
     box-shadow: 0 4px 6px rgba(90, 74, 66, 0.15);
     display: inline-block;
-    border: 3px solid var(--bg-warm);
+    border: 3px solid var(--border-subtle);
 }
 
 .photo-frame img {
@@ -51,10 +48,10 @@ body {
 
 .about-section h1 {
     font-size: 2.5rem;
-    color: var(--text-dark);
+    color: var(--text-primary);
     margin-bottom: 0.5rem;
     text-align: center;
-    background: linear-gradient(135deg, var(--bg-warm), var(--text-dark-slate));
+    background: linear-gradient(135deg, var(--color-pink), var(--color-accent));
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
 }
@@ -63,7 +60,7 @@ body {
     display: block;
     text-align: center;
     font-style: italic;
-    color: var(--text-medium);
+    color: var(--text-muted);
     margin-bottom: 1.5rem;
 }
 
@@ -73,7 +70,7 @@ body {
     line-height: 1.8;
     max-width: 600px;
     margin: 0 auto 1.5rem;
-    color: var(--text-medium);
+    color: var(--text-muted);
 }
 
 .skills {
@@ -85,13 +82,13 @@ body {
 }
 
 .skill-tag {
-    background-color: var(--bg-warm);
-    color: var(--text-dark);
+    background-color: var(--bg-surface);
+    color: var(--text-primary);
     padding: 0.4rem 1rem;
     border-radius: 9999px;
     font-size: 0.9rem;
     font-weight: 500;
-    border: 2px solid var(--bg-rose);
+    border: 2px solid var(--border-subtle);
 }
 
 .social-links {
@@ -99,7 +96,7 @@ body {
 }
 
 .social-links h2 {
-    color: var(--primary-pink);
+    color: var(--color-pink);
     margin-bottom: 1rem;
     font-size: 1.5rem;
     font-weight: 600;
@@ -113,18 +110,18 @@ body {
     height: 60px;
     margin: 0.5rem;
     border-radius: 50%;
-    background-color: var(--bg-medium);
-    color: var(--text-dark);
+    background-color: var(--bg-surface);
+    color: var(--text-primary);
     font-size: 1.8rem;
     text-decoration: none;
     transition: all 0.3s ease;
-    border: 2px solid var(--bg-base);
+    border: 2px solid var(--border-subtle);
 }
 
 .social-link:hover {
     transform: translateY(-5px) scale(1.1);
     box-shadow: 0 8px 24px rgba(232, 209, 197, 0.6);
-    background-color: var(--bg-warm);
+    background-color: var(--bg-surface);
 }
 
 .social-link.Instagram:hover { background-color: #e8d1c5; border-color: #ffc4d6; }
@@ -134,19 +131,19 @@ footer.footer {
     text-align: center;
     padding: 1.5rem;
     margin-top: 2rem;
-    border-top: 3px solid var(--primary-pink);
-    background: linear-gradient(180deg, transparent 0%, var(--bg-medium) 100%);
+    border-top: 3px solid var(--border-subtle);
+    background: linear-gradient(180deg, transparent 0%, var(--bg-main) 100%);
 }
 
 footer.footer .footer-text {
     font-weight: 600;
-    color: var(--text-dark);
+    color: var(--text-primary);
     display: block;
     margin-bottom: 0.5rem;
 }
 
 footer.footer .footer-email {
-    color: var(--primary-pink);
+    color: var(--color-pink);
     text-decoration: none;
     font-style: italic;
 }
