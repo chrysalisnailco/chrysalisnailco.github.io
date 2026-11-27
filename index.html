@@ -3,42 +3,28 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Hello, I'm Tech! Gel X, soft gel, shellac, manicures and pedicures. Book your appointment today.">
-    <meta name="theme-color" content="#FFB5C8">
-    <title>>Chrysalis Nail Co.</title>
- 
-    <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
- 
-    <link rel="stylesheet" href="style.css">
+    <title>Chrysalis Nail Co.</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
     <link rel="icon" type="image/png" href="favicon.png">
 </head>
 <body>
- 
-    <main class="container">
- 
-        <!-- Photo -->
-        <section class="photo-section">
+    <canvas id="ascii-canvas"></canvas>
+    <div class="loading" id="loading-screen"><div class="spinner">&lt; /&gt;</div></div>
+
+    <div class="container">
+        <div class="photo-section">
             <div class="photo-frame">
-                <img src="profile-photo.png" alt="Profile photo">
+                <img src="your-photo.png" alt="Profile Photo">
             </div>
-        </section>
- 
-        <!-- About -->
-        <section class="about-section">
-            <h1>Hello, I'm Abigail! 💖</h1>
-            <span class="subtitle">Wife ♡ Girl Mama ♡ Nail Tech</span>
- 
-            <p class="bio">
-                I'm thrilled to share my love for beautiful nails with you! As a Nail Technician,
-                I pour my passion and kind attention into every manicure. My goal is simple:
-                for you to leave feeling pampered, confident, and absolutely beautiful.
-            </p>
- 
-            <!-- Services -->
-            <h2 class="section-title">Services 💅</h2>
+        </div>
+
+        <div class="about-section">
+            <h1>Hello, I'm Abigail!</h1>
+            <span class="subtitle">Wife - Girl Mama - Nail Tech</span>
+            
+            <p class="bio">I'm thrilled to share my love for beautiful nails with you! As a Nail Technician at Almond Nails, I pour my passion and kind attention into every manicure. My goal is simple: for you to leave feeling pampered, confident, and absolutely beautiful.</p>
+
             <div class="skills">
                 <span class="skill-tag">Gel X Set</span>
                 <span class="skill-tag">Soft Gel Overlay</span>
@@ -48,24 +34,18 @@
                 <span class="skill-tag">Magic Polish Pedicure</span>
                 <span class="skill-tag">Colour Gel Pedicure</span>
             </div>
- 
-            <!-- Social links -->
+
             <div class="social-links">
-                <h2 class="section-title">Connect With Me ✨</h2>
-                <a href="https://www.instagram.com/chrysalisnailco/" target="_blank" rel="noopener noreferrer"
-                   class="social-link Instagram" aria-label="Follow me on Instagram" title="Follow me on Instagram">📷</a>
-                <a href="https://www.instagram.com/almondnailbar_steinbach/" target="_blank" rel="noopener noreferrer"
-                   class="social-link salon" aria-label="Visit the salon on Instagram" title="Visit Almond Nails Steinbach on Instagram">💅</a>
+                <h2 style="text-align:center; color: var(--primary-pink); margin-bottom:1rem;">Connect With Me ✨</h2>
+                <a href="https://www.instagram.com/chrysalisnailco/" target="Follow Me On Instagram" class="social-link Instagram">📷</a>
+                <a href="https://www.instagram.com/almondnailbar_steinbach/" target="_blank" class="social-link almondnailbar_steinbach">💅</a>
             </div>
-        </section>
- 
-    </main>
- 
-    <!-- Footer / booking -->
-    <footer class="footer">
-        <p class="footer-text">Ready for pretty nails? 💕</p>
-        <a href="https://www.phorest.com/salon/almondnailbarsteinbach" class="booking-btn">Book Now ✨</a>
-    </footer>
- 
+        </div>
+    </div>
+<footer class="footer">
+    <p class="footer-text">Book with me</p>
+    <a href="https://www.phorest.com/salon/almondnailbarsteinbach" class="footer-email">Almond Nails Steinbach</a>
+</footer>
+    <script src="scripts.js"></script>
 </body>
 </html>
