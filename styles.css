@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Quicksand:wght@400;500;600;700&display=swap');
+
 /* Color Variables - soft pastel pink with CadetBlue accents */
 :root {
     --bg-main: #FFF7F9;           /* Page background (soft blush) */
@@ -13,7 +15,7 @@
 }
 
 body {
-    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    font-family: 'Quicksand', 'Nunito', -apple-system, BlinkMacSystemFont, sans-serif;
     background-color: var(--bg-main);
     color: var(--text-primary);
     margin: 0;
@@ -48,6 +50,8 @@ body {
 }
 
 .about-section h1 {
+    font-family: 'Fredoka', 'Quicksand', sans-serif;
+    font-weight: 600;
     font-size: 2.5rem;
     color: var(--color-accent);
     margin-bottom: 0.5rem;
@@ -87,6 +91,16 @@ body {
     font-size: 0.9rem;
     font-weight: 500;
     border: 2px solid var(--color-pink);
+    transition: all 0.25s ease;
+}
+
+/* Pink tags flip to cadet blue on hover */
+.skill-tag:hover {
+    background-color: var(--color-cadet);
+    border-color: var(--color-cadet);
+    color: #FFFFFF;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 14px rgba(95, 158, 160, 0.3);
 }
 
 .social-links {
@@ -94,6 +108,7 @@ body {
 }
 
 .social-links h2 {
+    font-family: 'Fredoka', 'Quicksand', sans-serif;
     color: var(--color-cadet-dark);
     margin-bottom: 1rem;
     font-size: 1.5rem;
