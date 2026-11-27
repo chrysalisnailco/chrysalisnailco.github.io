@@ -1,12 +1,15 @@
-/* Color Variables */
+/* Color Variables - cutesy pastel pink + CadetBlue */
 :root {
-    --bg-main: #FFF9FB;           /* Main background */
-    --bg-surface: #F0FBF7;        /* Photo frame, social links */
-    --border-subtle: #F2DCE2;     /* Borders */
-    --color-pink: #FFB5C8;        /* Skill tag borders */
-    --color-seafoam: #5f9ea0;     /* Available for future use */
-    --color-accent: #D45D79;      /* Accent elements */
-    --color-highlight: #FFF3B0;   /* Skill tags, hovers */
+    --bg-main: #FFF5F8;           /* Main background (blush) */
+    --bg-surface: #E9F5F5;        /* Photo frame, social links (pale cadet) */
+    --border-subtle: #F7D6E0;     /* Soft pink borders */
+    --color-pink: #FFB5C8;        /* Pastel pink */
+    --color-pink-light: #FFE3EC;  /* Pink tag fill, hovers */
+    --color-pink-deep: #E8789A;   /* Stronger pink for headings */
+    --color-accent: #D45D79;      /* Rose accent */
+    --color-cadet: #5F9EA0;       /* CadetBlue */
+    --color-cadet-light: #CBE6E7; /* Pale cadet fill and borders */
+    --color-cadet-dark: #3F7F82;  /* Readable cadet for text */
     --text-primary: #3D3136;      /* Main text */
     --text-muted: #7D6B72;        /* Secondary text */
 }
@@ -35,9 +38,9 @@ body {
     background-color: var(--bg-surface);
     padding: 1rem;
     border-radius: 1rem;
-    box-shadow: 0 4px 6px rgba(61, 49, 54, 0.12);
+    box-shadow: 0 4px 10px rgba(232, 120, 154, 0.25);
     display: inline-block;
-    border: 3px solid var(--border-subtle);
+    border: 3px solid var(--color-pink);
 }
 
 .photo-frame img {
@@ -48,10 +51,10 @@ body {
 
 .about-section h1 {
     font-size: 2.5rem;
-    color: var(--text-primary);
+    color: var(--color-pink-deep);
     margin-bottom: 0.5rem;
     text-align: center;
-    background: linear-gradient(135deg, var(--color-pink), var(--color-accent));
+    background: linear-gradient(135deg, var(--color-pink-deep), var(--color-cadet));
     -webkit-background-clip: text;
     background-clip: text;
     -webkit-text-fill-color: transparent;
@@ -61,7 +64,7 @@ body {
     display: block;
     text-align: center;
     font-style: italic;
-    color: var(--text-muted);
+    color: var(--color-cadet-dark);
     margin-bottom: 1.5rem;
 }
 
@@ -82,8 +85,9 @@ body {
     margin-bottom: 2rem;
 }
 
+/* Pink tags */
 .skill-tag {
-    background-color: var(--color-highlight);
+    background-color: var(--color-pink-light);
     color: var(--text-primary);
     padding: 0.4rem 1rem;
     border-radius: 9999px;
@@ -92,12 +96,18 @@ body {
     border: 2px solid var(--color-pink);
 }
 
+/* Every other tag is cadet blue for a pink/blue mix */
+.skill-tag:nth-child(even) {
+    background-color: var(--color-cadet-light);
+    border-color: var(--color-cadet);
+}
+
 .social-links {
     text-align: center;
 }
 
 .social-links h2 {
-    color: var(--color-accent);
+    color: var(--color-cadet-dark);
     margin-bottom: 1rem;
     font-size: 1.5rem;
     font-weight: 600;
@@ -112,26 +122,27 @@ body {
     margin: 0.5rem;
     border-radius: 50%;
     background-color: var(--bg-surface);
-    color: var(--text-primary);
+    color: var(--color-cadet-dark);
     font-size: 1.8rem;
     text-decoration: none;
     transition: all 0.3s ease;
-    border: 2px solid var(--border-subtle);
+    border: 2px solid var(--color-cadet-light);
 }
 
 .social-link:hover {
     transform: translateY(-5px) scale(1.1);
-    box-shadow: 0 8px 24px rgba(212, 93, 121, 0.3);
-    background-color: var(--color-highlight);
+    box-shadow: 0 8px 24px rgba(232, 120, 154, 0.35);
+    background-color: var(--color-pink-light);
     border-color: var(--color-pink);
+    color: var(--color-accent);
 }
 
 footer.footer {
     text-align: center;
     padding: 1.5rem;
     margin-top: 2rem;
-    border-top: 3px solid var(--border-subtle);
-    background: linear-gradient(180deg, transparent 0%, var(--bg-main) 100%);
+    border-top: 3px dotted var(--color-pink);
+    background: linear-gradient(180deg, transparent 0%, var(--bg-surface) 100%);
 }
 
 footer.footer .footer-text {
@@ -142,11 +153,12 @@ footer.footer .footer-text {
 }
 
 footer.footer .footer-email {
-    color: var(--color-accent);
+    color: var(--color-cadet-dark);
     text-decoration: none;
     font-style: italic;
 }
 
 footer.footer .footer-email:hover {
+    color: var(--color-accent);
     text-decoration: underline;
 }
