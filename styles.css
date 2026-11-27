@@ -6,9 +6,12 @@
     --bg-base: #fff1e6;
     --bg-warm: #eddcd2;
     --bg-rose: #e8d1c5;
-    --primary-pink: #e8d1c5;
+    --primary-pink: #ffc4d6;
     --text-dark: #5a4a42;
     --text-medium: #6d5b53;
+    --acc-seafoam-light: #a3d9d1;
+    --text-dark-slate: #3a4e4b;
+    --text-dark-navy: #3b4451;
 }
 
 body {
@@ -51,7 +54,7 @@ body {
     color: var(--text-dark);
     margin-bottom: 0.5rem;
     text-align: center;
-    background: linear-gradient(135deg, var(--bg-base), var(--bg-warm));
+    background: linear-gradient(135deg, var(--bg-warm), var(--text-dark-slate));
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
 }
@@ -124,20 +127,8 @@ body {
     background-color: var(--bg-warm);
 }
 
-.social-link.github:hover { 
-    background-color: var(--bg-rose); 
-    border-color: var(--primary-pink);
-}
-.social-link.discord:hover { 
-    background-color: var(--bg-medium); 
-    border-color: var(--text-dark);
-    color: var(--text-dark);
-}
-.social-link.bluesky:hover { 
-    background-color: var(--bg-light); 
-    border-color: var(--text-dark);
-    color: var(--text-dark);
-}
+.social-link.Instagram:hover { background-color: #e8d1c5; border-color: #ffc4d6; }
+.social-link.almondnailbar_steinbach:hover { background-color: #e8d1c5; border-color: #ffc4d6; color: white; }
 
 footer.footer {
     text-align: center;
