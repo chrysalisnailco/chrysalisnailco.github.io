@@ -1,20 +1,20 @@
 /* Color Variables */
 :root {
---bg-main: #FFF9FB;           /* Main background */
---bg-surface: #F0FBF7;        /* Photo frame, social links */
---border-subtle: #F2DCE2;     /* Borders */
---color-pink: #FFB5C8;        /* Skill tag borders */
---color-seafoam: #A8E6CF;     /* Available for future use */
---color-accent: #D45D79;      /* Accent elements */
---color-highlight: #FFF3B0;   /* Skill tags, hovers */
---text-primary: #3D3136;      /* Main text */
---text-muted: #7D6B72; 
+    --bg-main: #FFF9FB;           /* Main background */
+    --bg-surface: #F0FBF7;        /* Photo frame, social links */
+    --border-subtle: #F2DCE2;     /* Borders */
+    --color-pink: #FFB5C8;        /* Skill tag borders */
+    --color-seafoam: #5f9ea0;     /* Available for future use */
+    --color-accent: #D45D79;      /* Accent elements */
+    --color-highlight: #FFF3B0;   /* Skill tags, hovers */
+    --text-primary: #3D3136;      /* Main text */
+    --text-muted: #7D6B72;        /* Secondary text */
 }
 
 body {
     font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-    background-color: var(--bg-lightest);
-    color: var(--text-dark);
+    background-color: var(--bg-main);
+    color: var(--text-primary);
     margin: 0;
     padding: 0;
     line-height: 1.6;
@@ -32,10 +32,10 @@ body {
 }
 
 .photo-frame {
-    background-color: var(--bg-main);
+    background-color: var(--bg-surface);
     padding: 1rem;
     border-radius: 1rem;
-    box-shadow: 0 4px 6px rgba(90, 74, 66, 0.15);
+    box-shadow: 0 4px 6px rgba(61, 49, 54, 0.12);
     display: inline-block;
     border: 3px solid var(--border-subtle);
 }
@@ -53,6 +53,7 @@ body {
     text-align: center;
     background: linear-gradient(135deg, var(--color-pink), var(--color-accent));
     -webkit-background-clip: text;
+    background-clip: text;
     -webkit-text-fill-color: transparent;
 }
 
@@ -82,13 +83,13 @@ body {
 }
 
 .skill-tag {
-    background-color: var(--bg-surface);
+    background-color: var(--color-highlight);
     color: var(--text-primary);
     padding: 0.4rem 1rem;
     border-radius: 9999px;
     font-size: 0.9rem;
     font-weight: 500;
-    border: 2px solid var(--border-subtle);
+    border: 2px solid var(--color-pink);
 }
 
 .social-links {
@@ -96,7 +97,7 @@ body {
 }
 
 .social-links h2 {
-    color: var(--color-pink);
+    color: var(--color-accent);
     margin-bottom: 1rem;
     font-size: 1.5rem;
     font-weight: 600;
@@ -120,12 +121,10 @@ body {
 
 .social-link:hover {
     transform: translateY(-5px) scale(1.1);
-    box-shadow: 0 8px 24px rgba(232, 209, 197, 0.6);
-    background-color: var(--bg-surface);
+    box-shadow: 0 8px 24px rgba(212, 93, 121, 0.3);
+    background-color: var(--color-highlight);
+    border-color: var(--color-pink);
 }
-
-.social-link.Instagram:hover { background-color: #e8d1c5; border-color: #ffc4d6; }
-.social-link.almondnailbar_steinbach:hover { background-color: #e8d1c5; border-color: #ffc4d6; color: white; }
 
 footer.footer {
     text-align: center;
@@ -143,7 +142,7 @@ footer.footer .footer-text {
 }
 
 footer.footer .footer-email {
-    color: var(--color-pink);
+    color: var(--color-accent);
     text-decoration: none;
     font-style: italic;
 }
