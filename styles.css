@@ -1,15 +1,13 @@
-/* Color Variables - cutesy pastel pink + CadetBlue */
+/* Color Variables - soft pastel pink with CadetBlue accents */
 :root {
-    --bg-main: #FFF5F8;           /* Main background (blush) */
-    --bg-surface: #E9F5F5;        /* Photo frame, social links (pale cadet) */
-    --border-subtle: #F7D6E0;     /* Soft pink borders */
+    --bg-main: #FFF7F9;           /* Page background (soft blush) */
+    --bg-surface: #FFFFFF;        /* Photo frame */
+    --border-subtle: #F8DCE5;     /* Soft pink borders */
     --color-pink: #FFB5C8;        /* Pastel pink */
-    --color-pink-light: #FFE3EC;  /* Pink tag fill, hovers */
-    --color-pink-deep: #E8789A;   /* Stronger pink for headings */
-    --color-accent: #D45D79;      /* Rose accent */
+    --color-pink-light: #FFEAF0;  /* Tag fill, hovers */
+    --color-accent: #E0708C;      /* Pink for headings */
     --color-cadet: #5F9EA0;       /* CadetBlue */
-    --color-cadet-light: #CBE6E7; /* Pale cadet fill and borders */
-    --color-cadet-dark: #3F7F82;  /* Readable cadet for text */
+    --color-cadet-dark: #4A8688;  /* CadetBlue for text and links */
     --text-primary: #3D3136;      /* Main text */
     --text-muted: #7D6B72;        /* Secondary text */
 }
@@ -38,7 +36,7 @@ body {
     background-color: var(--bg-surface);
     padding: 1rem;
     border-radius: 1rem;
-    box-shadow: 0 4px 10px rgba(232, 120, 154, 0.25);
+    box-shadow: 0 4px 12px rgba(224, 112, 140, 0.18);
     display: inline-block;
     border: 3px solid var(--color-pink);
 }
@@ -51,13 +49,9 @@ body {
 
 .about-section h1 {
     font-size: 2.5rem;
-    color: var(--color-pink-deep);
+    color: var(--color-accent);
     margin-bottom: 0.5rem;
     text-align: center;
-    background: linear-gradient(135deg, var(--color-pink-deep), var(--color-cadet));
-    -webkit-background-clip: text;
-    background-clip: text;
-    -webkit-text-fill-color: transparent;
 }
 
 .subtitle {
@@ -85,7 +79,6 @@ body {
     margin-bottom: 2rem;
 }
 
-/* Pink tags */
 .skill-tag {
     background-color: var(--color-pink-light);
     color: var(--text-primary);
@@ -94,12 +87,6 @@ body {
     font-size: 0.9rem;
     font-weight: 500;
     border: 2px solid var(--color-pink);
-}
-
-/* Every other tag is cadet blue for a pink/blue mix */
-.skill-tag:nth-child(even) {
-    background-color: var(--color-cadet-light);
-    border-color: var(--color-cadet);
 }
 
 .social-links {
@@ -113,6 +100,7 @@ body {
     font-weight: 600;
 }
 
+/* Solid cadet blue circles with white icons */
 .social-link {
     display: inline-flex;
     align-items: center;
@@ -121,28 +109,26 @@ body {
     height: 60px;
     margin: 0.5rem;
     border-radius: 50%;
-    background-color: var(--bg-surface);
-    color: var(--color-cadet-dark);
+    background-color: var(--color-cadet);
+    color: #FFFFFF;
     font-size: 1.8rem;
     text-decoration: none;
     transition: all 0.3s ease;
-    border: 2px solid var(--color-cadet-light);
+    border: 2px solid var(--color-cadet);
 }
 
 .social-link:hover {
     transform: translateY(-5px) scale(1.1);
-    box-shadow: 0 8px 24px rgba(232, 120, 154, 0.35);
-    background-color: var(--color-pink-light);
+    box-shadow: 0 8px 20px rgba(95, 158, 160, 0.35);
+    background-color: var(--color-pink);
     border-color: var(--color-pink);
-    color: var(--color-accent);
 }
 
 footer.footer {
     text-align: center;
     padding: 1.5rem;
     margin-top: 2rem;
-    border-top: 3px dotted var(--color-pink);
-    background: linear-gradient(180deg, transparent 0%, var(--bg-surface) 100%);
+    border-top: 2px solid var(--border-subtle);
 }
 
 footer.footer .footer-text {
