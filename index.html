@@ -33,6 +33,37 @@
                 <span class="skill-tag">Colour Gel Pedicure</span>
             </div>
 
+<div id="ig-embed-container"></div>
+
+<script>
+  async function loadLatestInstagram() {
+    try {
+      const res = await fetch('./latest-ig.json?v=' + Date.now());
+      const data = await res.json();
+      if (!data.permalink) return;
+
+      const container = document.getElementById('ig-embed-container');
+      container.innerHTML = `
+        <blockquote
+          class="instagram-media"
+          data-instgrm-permalink="${data.permalink}"
+          data-instgrm-version="14"
+          style="max-width:540px; width:100%; margin:0 auto;">
+        </blockquote>
+      `;
+
+      const script = document.createElement('script');
+      script.async = true;
+      script.src = 'https://www.instagram.com/embed.js';
+      document.body.appendChild(script);
+    } catch (err) {
+      console.error('Failed to load Instagram embed:', err);
+    }
+  }
+
+  loadLatestInstagram();
+</script>  
+
 <div class="social-links">
                 <h2 class="section-title">See What I am Up To ✨</h2>
                 <a href="https://www.instagram.com/chrysalisnailco/" target="_blank" rel="noopener noreferrer"
