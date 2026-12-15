@@ -1,5 +1,5 @@
-/* Fun, rounded fonts: Baloo 2 for text, Pacifico for the big name */
-@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700&family=Pacifico&display=swap');
+/* Elegant fonts: Cormorant Garamond for the name and headings, Jost for text */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Jost:wght@300;400;500&display=swap');
 
 /* Color Variables */
 :root {
@@ -22,7 +22,8 @@
 }
 
 body {
-    font-family: 'Baloo 2', ui-rounded, 'Nunito', 'Trebuchet MS', sans-serif;
+    font-family: 'Jost', 'Helvetica Neue', Arial, sans-serif;
+    font-weight: 400;
     background-color: var(--grey-surface);
     color: var(--ink);
     margin: 0;
@@ -155,16 +156,18 @@ a:focus-visible {
     display: table;               /* shrink-wraps the pink stripe, stays on its own line */
     margin-left: auto;
     margin-right: auto;
-    font-family: 'Pacifico', 'Baloo 2', cursive;
-    font-weight: 400;
-    font-size: 2.3rem;
-    line-height: 1.5;
+    font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+    font-style: italic;
+    font-weight: 600;
+    font-size: 3rem;
+    line-height: 1.3;
+    letter-spacing: 0.01em;
     color: var(--ink);
     margin-top: 0;
     margin-bottom: 0.5rem;
-    padding: 0 0.5rem;
+    padding: 0 0.6rem;
     /* pink highlighter stripe behind the name */
-    background-image: linear-gradient(transparent 58%, var(--pink) 58%, var(--pink) 86%, transparent 86%);
+    background-image: linear-gradient(transparent 62%, var(--pink) 62%, var(--pink) 86%, transparent 86%);
 }
 
 .subtitle {
@@ -172,16 +175,18 @@ a:focus-visible {
     background-color: var(--pink-light);
     border: 2px solid var(--pink);
     color: var(--ink);
-    font-weight: 600;
-    font-size: 1rem;
-    padding: 0.15rem 1.1rem;
+    font-weight: 400;
+    font-size: 0.95rem;
+    letter-spacing: 0.06em;
+    padding: 0.2rem 1.2rem;
     border-radius: 9999px;
     margin-bottom: 1.25rem;
 }
 
 .bio {
-    font-size: 1.1rem;
-    line-height: 1.7;
+    font-size: 1.05rem;
+    font-weight: 300;
+    line-height: 1.8;
     max-width: 520px;
     margin: 0 auto 1rem;
     color: var(--text-muted);
@@ -192,9 +197,10 @@ a:focus-visible {
     display: flex;
     align-items: center;
     gap: 0.75rem;
-    font-family: 'Baloo 2', ui-rounded, sans-serif;
-    font-size: 1.45rem;
-    font-weight: 700;
+    font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+    font-size: 1.8rem;
+    font-weight: 600;
+    letter-spacing: 0.01em;
     color: var(--ink);
     margin: 2rem 0 1.1rem;
 }
@@ -218,10 +224,11 @@ a:focus-visible {
 .skill-tag {
     background-color: var(--pink-light);
     color: var(--ink);
-    padding: 0.15rem 1rem;
+    padding: 0.2rem 1.1rem;
     border-radius: 9999px;
-    font-size: 1rem;
-    font-weight: 600;
+    font-size: 0.95rem;
+    font-weight: 400;
+    letter-spacing: 0.03em;
     border: 2px solid var(--pink);
     transition: all 0.25s ease;
     cursor: default;
@@ -254,8 +261,9 @@ a:focus-visible {
     gap: 0.25rem;
     text-decoration: none;
     color: var(--ink);
-    font-weight: 600;
-    font-size: 1rem;
+    font-weight: 400;
+    font-size: 0.95rem;
+    letter-spacing: 0.03em;
 }
 
 .social-icon {
@@ -292,8 +300,10 @@ footer.footer {
 }
 
 footer.footer .footer-text {
-    font-weight: 700;
-    font-size: 1.35rem;
+    font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+    font-style: italic;
+    font-weight: 600;
+    font-size: 1.7rem;
     color: var(--ink);
     margin: 0 0 0.75rem;
 }
@@ -302,9 +312,10 @@ footer.footer .booking-btn {
     display: inline-block;
     background-color: var(--pink);
     color: var(--ink);
-    font-weight: 700;
-    font-size: 1.15rem;
-    padding: 0.4rem 2rem;
+    font-weight: 500;
+    font-size: 1.05rem;
+    letter-spacing: 0.06em;
+    padding: 0.45rem 2.2rem;
     border-radius: 9999px;
     text-decoration: none;
     box-shadow: 0 4px 12px rgba(238, 157, 181, 0.45);
@@ -325,7 +336,7 @@ footer.footer .booking-btn:hover {
     }
 
     .about-section h1 {
-        font-size: 1.9rem;
+        font-size: 2.4rem;
     }
 
     .butterfly-photo {
